@@ -1,0 +1,5 @@
+/venv/
+/healthcare_backend/.env
+/healthcare_backend/db.sqlite3
+/healthcare_backend/**/__pycache__/
+/healthcare_backend/**/*.py[cod]

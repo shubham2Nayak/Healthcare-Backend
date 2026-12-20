@@ -1,0 +1,7 @@
+# Use this workspace to collaborate
+workspace:
+  id: dd19661a-8fe3-4d02-855c-6710994067f9
+
+localResources:
+  collections:
+    - ../healthcare_backend/Postman_Healthcare_API.json
